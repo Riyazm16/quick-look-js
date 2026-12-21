@@ -1,0 +1,7 @@
+src/
+tests/
+examples/
+scripts/
+.github/
+.DS_Store
+*.tgz

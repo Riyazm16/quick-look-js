@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quicklook-js — Browser Example</title>
+    <link rel="stylesheet" href="../dist/styles.css" />
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 24px; background: #f5f5f7; }
+      #preview { height: 75vh; margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <h1>quicklook-js Browser Example</h1>
+    <input id="picker" type="file" accept=".pdf,.png,.jpg,.jpeg,.txt,.docx,.xlsx,.xls,.ods,.csv,.pptx" />
+    <div id="preview"></div>
+
+    <script src="../dist/quicklook.browser.js"></script>
+    <script>
+      const ql = window.QuickLook.createQuickLook({
+        // Optional: point to your local folder containing xlsx.full.min.js,
+        // jszip.min.js, docx-preview.min.js, and pptx-preview.umd.js
+        vendorBaseUrl: '/vendor',
+      });
+
+      document.getElementById('picker').addEventListener('change', async (e) => {
+        const file = e.target.files?.[0];
+        if (file) {
+          await ql.render(file, document.getElementById('preview'));
+        }
+      });
+    </script>
+  </body>
+</html>

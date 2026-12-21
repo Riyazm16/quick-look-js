@@ -1,0 +1,71 @@
+{
+  "name": "quicklook-js",
+  "version": "1.0.0",
+  "description": "Zero-backend, privacy-first browser file preview library for PDF, PNG, JPG, TXT, Word (DOCX), Excel (XLSX, XLS, ODS, CSV), and PowerPoint (PPTX) files.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./browser": "./dist/quicklook.browser.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "file-preview",
+    "document-viewer",
+    "office-preview",
+    "excel-viewer",
+    "docx-preview",
+    "pptx-preview",
+    "pdf-viewer",
+    "browser-preview",
+    "quicklook",
+    "client-side",
+    "spreadsheet-viewer",
+    "libreoffice",
+    "zero-backend",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riyaj.mulla/quicklook-js.git"
+  },
+  "homepage": "https://github.com/riyaj.mulla/quicklook-js#readme",
+  "bugs": {
+    "url": "https://github.com/riyaj.mulla/quicklook-js/issues"
+  },
+  "author": {
+    "name": "Riyaj Mulla",
+    "url": "https://github.com/riyaj.mulla"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "docx-preview": ">=0.3.0",
+    "jszip": ">=3.10.0",
+    "pptx-preview": ">=1.0.0",
+    "xlsx": ">=0.18.0"
+  },
+  "peerDependenciesMeta": {
+    "docx-preview": { "optional": true },
+    "jszip": { "optional": true },
+    "pptx-preview": { "optional": true },
+    "xlsx": { "optional": true }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node scripts/lint.mjs",
+    "prepublishOnly": "npm run lint && npm run build && npm test"
+  }
+}
