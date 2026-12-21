@@ -1,5 +1,5 @@
 {
-  "name": "quicklook-js",
+  "name": "quick-file-look-js",
   "version": "1.0.0",
   "description": "Zero-backend, privacy-first browser file preview library for PDF, PNG, JPG, TXT, Word (DOCX), Excel (XLSX, XLS, ODS, CSV), and PowerPoint (PPTX) files.",
   "type": "module",
