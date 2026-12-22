@@ -9,7 +9,7 @@
 
 `quicklook-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **zero runtime dependencies**.
 
-> **Demo:** [quicklook-demo](https://github.com/riyaj.mulla/quicklook-demo)
+> **Demo:** [quicklook-demo](https://github.com/Riyazm16/quicklook-demo)
 
 ---
 
@@ -124,7 +124,7 @@ input.addEventListener('change', async () => {
 
 - [examples/browser-basic.html](./examples/browser-basic.html) — Plain HTML + zero-build browser example
 - [examples/react-wrapper.tsx](./examples/react-wrapper.tsx) — Reusable React / Next.js component wrapper
-- [quicklook-demo](https://github.com/riyaj.mulla/quicklook-demo) — Full macOS Quick Look–style demo app with 25 multi-size sample files and Spacebar modal overlay
+- [quicklook-demo](https://github.com/Riyazm16/quicklook-demo) — Full macOS Quick Look–style demo app with 25 multi-size sample files and Spacebar modal overlay
 
 ---
 
@@ -144,4 +144,4 @@ Contributions are welcome! Please read [CONTRIBUTING.md](./CONTRIBUTING.md) befo
 
 ## License
 
-[MIT](./LICENSE) © [Riyaj Mulla](https://github.com/riyaj.mulla)
+[MIT](./LICENSE) © [Riyaj Mulla](https://github.com/Riyazm16)

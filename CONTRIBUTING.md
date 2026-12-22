@@ -5,7 +5,7 @@ Thank you for your interest in improving `quicklook-js`!
 ## Development Setup
 
 ```bash
-git clone https://github.com/riyaj.mulla/quicklook-js.git
+git clone https://github.com/Riyazm16/quick-look-js.git
 cd quicklook-js
 npm run build
 npm run lint
