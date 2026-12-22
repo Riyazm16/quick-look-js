@@ -8,7 +8,7 @@
 
 `quick-file-look-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **out-of-the-box lazy-loaded Office parsers**.
 
-> **Demo:** [quicklook-demo](https://github.com/Riyazm16/quicklook-demo)
+> **Demo:** [quicklook-demo](https://quick-file-look-demo.netlify.app/)
 
 ---
 
