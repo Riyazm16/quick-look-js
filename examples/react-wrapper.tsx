@@ -7,12 +7,12 @@ interface FilePreviewProps {
   vendorBaseUrl?: string;
 }
 
-export function FilePreview({ file, vendorBaseUrl = '/vendor' }: FilePreviewProps) {
+export function FilePreview({ file, vendorBaseUrl }: FilePreviewProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const instanceRef = useRef<ReturnType<typeof createQuickLook> | null>(null);
 
   useEffect(() => {
-    instanceRef.current = createQuickLook({ vendorBaseUrl });
+    instanceRef.current = createQuickLook(vendorBaseUrl ? { vendorBaseUrl } : {});
     return () => {
       instanceRef.current?.destroy(containerRef.current ?? undefined);
     };

@@ -15,7 +15,7 @@ npm test
 ## Guidelines
 
 1. Keep the core library **100% browser-only** — never add external network calls, telemetry, or third-party iframe viewers.
-2. Keep `quick-file-look-js` dependency-free (`0` runtime dependencies); optional Office parsers should remain lazy-loaded or injected via `options.parsers`.
+2. Keep Office parser dependencies pinned to exact versions and lazy-loaded on demand so PDF, image, and text previews remain instant.
 3. Update `src/index.d.ts`, `tests/quicklook.test.mjs`, and `README.md` when changing public APIs.
 4. Ensure `npm run lint`, `npm run build`, and `npm test` all pass before opening a pull request.
 

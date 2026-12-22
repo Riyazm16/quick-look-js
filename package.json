@@ -1,6 +1,6 @@
 {
   "name": "quick-file-look-js",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-backend, privacy-first browser file preview library for PDF, PNG, JPG, TXT, Word (DOCX), Excel (XLSX, XLS, ODS, CSV), and PowerPoint (PPTX) files.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -50,17 +50,11 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "peerDependencies": {
-    "docx-preview": ">=0.3.0",
-    "jszip": ">=3.10.0",
-    "pptx-preview": ">=1.0.0",
-    "xlsx": ">=0.18.0"
-  },
-  "peerDependenciesMeta": {
-    "docx-preview": { "optional": true },
-    "jszip": { "optional": true },
-    "pptx-preview": { "optional": true },
-    "xlsx": { "optional": true }
+  "dependencies": {
+    "docx-preview": "0.3.3",
+    "jszip": "3.10.1",
+    "pptx-preview": "1.0.7",
+    "xlsx": "0.18.5"
   },
   "scripts": {
     "build": "node scripts/build.mjs",

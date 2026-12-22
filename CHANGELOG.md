@@ -5,6 +5,12 @@ All notable changes to `quick-file-look-js` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-22
+
+### Added
+- Built-in lazy `import()` support for `xlsx`, `docx-preview`, `jszip`, and `pptx-preview` so all 11 formats work out of the box after `npm install quick-file-look-js`.
+- Pinned exact dependency versions (`docx-preview@0.3.3`, `jszip@3.10.1`, `pptx-preview@1.0.7`, `xlsx@0.18.5`) to prevent upstream breaking changes.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

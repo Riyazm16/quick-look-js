@@ -16,6 +16,15 @@ export async function renderSpreadsheetPreview({
   }
 
   if (!xlsxLib) {
+    try {
+      const mod = await import('xlsx');
+      xlsxLib = mod?.read ? mod : mod?.default || null;
+    } catch {
+      xlsxLib = null;
+    }
+  }
+
+  if (!xlsxLib) {
     throw new Error(
       'SheetJS parser not found. Pass options.parsers.xlsx or configure options.vendorBaseUrl.'
     );

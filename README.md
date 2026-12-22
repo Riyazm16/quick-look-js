@@ -5,9 +5,8 @@
 [![npm version](https://img.shields.io/npm/v/quick-file-look-js.svg)](https://www.npmjs.com/package/quick-file-look-js)
 [![npm downloads](https://img.shields.io/npm/dm/quick-file-look-js.svg)](https://www.npmjs.com/package/quick-file-look-js)
 [![license](https://img.shields.io/github/license/Riyazm16/quick-file-look-js.svg)](./LICENSE)
-[![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 
-`quick-file-look-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **zero runtime dependencies**.
+`quick-file-look-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **out-of-the-box lazy-loaded Office parsers**.
 
 > **Demo:** [quicklook-demo](https://github.com/Riyazm16/quicklook-demo)
 
@@ -29,12 +28,7 @@
 npm install quick-file-look-js
 ```
 
-Install only the optional Office parsers you need (not required for PDF, PNG, JPG, or TXT):
-
-```bash
-# Optional parsers for Office & LibreOffice formats
-npm install xlsx docx-preview jszip pptx-preview
-```
+All required Office parsers (`xlsx`, `docx-preview`, `jszip`, `pptx-preview`) are included at locked versions and lazy-loaded on demand only when an Office file is previewed.
 
 ---
 
@@ -45,16 +39,8 @@ npm install xlsx docx-preview jszip pptx-preview
 ```ts
 import { createQuickLook } from 'quick-file-look-js';
 import 'quick-file-look-js/styles.css';
-import * as XLSX from 'xlsx';
-import * as docxPreview from 'docx-preview';
-import * as pptxPreview from 'pptx-preview';
 
 const quicklook = createQuickLook({
-  parsers: {
-    xlsx: XLSX,
-    docxPreview,
-    pptxPreview,
-  },
   onRenderComplete: ({ format, elapsedMs, details }) => {
     console.info(`Previewed .${format} (${details}) in ${elapsedMs}ms`);
   },

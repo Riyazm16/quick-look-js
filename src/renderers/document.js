@@ -17,6 +17,19 @@ export async function renderDocxPreview({
     docxLib = typeof window !== 'undefined' ? window.docx : null;
   }
 
+  if (!docxLib) {
+    try {
+      if (typeof window !== 'undefined' && !window.JSZip) {
+        const jszipMod = await import('jszip');
+        window.JSZip = jszipMod?.default || jszipMod;
+      }
+      const mod = await import('docx-preview');
+      docxLib = typeof mod?.renderAsync === 'function' ? mod : mod?.default || null;
+    } catch {
+      docxLib = null;
+    }
+  }
+
   if (!docxLib || typeof docxLib.renderAsync !== 'function') {
     throw new Error(
       'docx-preview parser not found. Pass options.parsers.docxPreview or configure options.vendorBaseUrl.'
@@ -62,6 +75,15 @@ export async function renderPptxPreview({
     const base = options.vendorBaseUrl.replace(/\/+$/, '');
     await loadScriptOnce(`${base}/pptx-preview.umd.js`);
     pptxLib = typeof window !== 'undefined' ? window.pptxPreview : null;
+  }
+
+  if (!pptxLib) {
+    try {
+      const mod = await import('pptx-preview');
+      pptxLib = typeof mod?.init === 'function' ? mod : mod?.default || null;
+    } catch {
+      pptxLib = null;
+    }
   }
 
   if (!pptxLib || typeof pptxLib.init !== 'function') {
