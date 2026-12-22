@@ -9,7 +9,7 @@ labels: enhancement
 Describe the workflow or file format you need.
 
 ## Proposed Solution
-How you'd like `quicklook-js` to support it (keeping 100% client-side privacy).
+How you'd like `quick-file-look-js` to support it (keeping 100% client-side privacy).
 
 ## Alternatives Considered
 Any workarounds you've tried.

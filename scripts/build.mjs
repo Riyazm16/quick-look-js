@@ -66,7 +66,7 @@ fs.writeFileSync(path.join(DIST, 'quicklook.browser.js'), browserOutput, 'utf8')
 fs.copyFileSync(path.join(SRC, 'index.d.ts'), path.join(DIST, 'index.d.ts'));
 fs.copyFileSync(path.join(SRC, 'styles.css'), path.join(DIST, 'styles.css'));
 
-console.log('Built quicklook-js into dist/:');
+console.log(`Built ${pkg.name} into dist/:`);
 for (const file of fs.readdirSync(DIST).sort()) {
   const size = fs.statSync(path.join(DIST, file)).size;
   console.log(`  - dist/${file} (${(size / 1024).toFixed(1)} KB)`);

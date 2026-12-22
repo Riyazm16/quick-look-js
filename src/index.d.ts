@@ -1,4 +1,4 @@
-/*! quicklook-js | MIT License | (c) Riyaj Mulla */
+/*! quick-file-look-js | MIT License | (c) Riyaj Mulla */
 
 export type QuickLookCategory =
   | 'pdf'

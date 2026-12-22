@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a rendering issue or unexpected behavior in quicklook-js
+about: Report a rendering issue or unexpected behavior in quick-file-look-js
 title: "[Bug]: "
 labels: bug
 ---

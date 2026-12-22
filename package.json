@@ -36,11 +36,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Riyazm16/quick-look-js.git"
+    "url": "git+https://github.com/Riyazm16/quick-file-look-js.git"
   },
-  "homepage": "https://github.com/Riyazm16/quick-look-js#readme",
+  "homepage": "https://github.com/Riyazm16/quick-file-look-js#readme",
   "bugs": {
-    "url": "https://github.com/Riyazm16/quick-look-js/issues"
+    "url": "https://github.com/Riyazm16/quick-file-look-js/issues"
   },
   "author": {
     "name": "Riyaj Mulla",

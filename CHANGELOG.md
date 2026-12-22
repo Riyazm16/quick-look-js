@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `quicklook-js` will be documented in this file.
+All notable changes to `quick-file-look-js` will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2026-12-21
 
 ### Added
-- Initial release of `quicklook-js`.
+- Initial release of `quick-file-look-js`.
 - 100% browser-only, zero-backend preview support for:
   - **PDF** (`.pdf`) via native browser PDF engine with in-memory `blob:` URLs
   - **Images** (`.png`, `.jpg`, `.jpeg`) with checkerboard backdrop and Fit / 100% / zoom controls

@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
-import { createQuickLook } from 'quicklook-js';
-import 'quicklook-js/styles.css';
+import { createQuickLook } from 'quick-file-look-js';
+import 'quick-file-look-js/styles.css';
 
 interface FilePreviewProps {
   file: File | null;

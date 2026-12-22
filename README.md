@@ -1,13 +1,13 @@
-# quicklook-js
+# quick-file-look-js
 
 **Instant, zero-backend browser file preview for PDF, images, text, Word, Excel, LibreOffice Calc, and PowerPoint — 100% client-side.**
 
-[![npm version](https://img.shields.io/npm/v/quicklook-js.svg)](https://www.npmjs.com/package/quicklook-js)
-[![npm downloads](https://img.shields.io/npm/dm/quicklook-js.svg)](https://www.npmjs.com/package/quicklook-js)
-[![license](https://img.shields.io/npm/l/quicklook-js.svg)](./LICENSE)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/quicklook-js)](https://bundlephobia.com/package/quicklook-js)
+[![npm version](https://img.shields.io/npm/v/quick-file-look-js.svg)](https://www.npmjs.com/package/quick-file-look-js)
+[![npm downloads](https://img.shields.io/npm/dm/quick-file-look-js.svg)](https://www.npmjs.com/package/quick-file-look-js)
+[![license](https://img.shields.io/github/license/Riyazm16/quick-file-look-js.svg)](./LICENSE)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 
-`quicklook-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **zero runtime dependencies**.
+`quick-file-look-js` is a lightweight, privacy-first JavaScript & TypeScript **document viewer** and **browser file preview** library inspired by macOS Quick Look. Preview **PDF**, **PNG**, **JPG/JPEG**, **TXT**, **Word (`.docx`)**, **Excel (`.xlsx`, `.xls`)**, **LibreOffice Calc (`.ods`)**, **CSV**, and **PowerPoint (`.pptx`)** files directly in the browser with **zero server uploads** and **zero runtime dependencies**.
 
 > **Demo:** [quicklook-demo](https://github.com/Riyazm16/quicklook-demo)
 
@@ -26,7 +26,7 @@
 ## Install
 
 ```bash
-npm install quicklook-js
+npm install quick-file-look-js
 ```
 
 Install only the optional Office parsers you need (not required for PDF, PNG, JPG, or TXT):
@@ -43,8 +43,8 @@ npm install xlsx docx-preview jszip pptx-preview
 ### 1. With a Bundler (React, Next.js, Vite, Webpack)
 
 ```ts
-import { createQuickLook } from 'quicklook-js';
-import 'quicklook-js/styles.css';
+import { createQuickLook } from 'quick-file-look-js';
+import 'quick-file-look-js/styles.css';
 import * as XLSX from 'xlsx';
 import * as docxPreview from 'docx-preview';
 import * as pptxPreview from 'pptx-preview';
@@ -130,7 +130,7 @@ input.addEventListener('change', async () => {
 
 ## Privacy & Content-Security-Policy (CSP)
 
-Because `quicklook-js` never sends data to external servers, it works under strict CSP rules:
+Because `quick-file-look-js` never sends data to external servers, it works under strict CSP rules:
 
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' blob:; frame-src blob:; object-src blob:; form-action 'none';
